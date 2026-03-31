@@ -94,6 +94,8 @@ The ATtiny85 has only 6 standard GPIO pins. One is tied to the Reset function, l
 
 \section{Hardware Wiring Connections}
 
+Refer to the TABLE \ref{tab:wiring}
+
 \begin{table*}[htbp]
 \centering
 \caption{Hardware Wiring Connections}
@@ -170,6 +172,8 @@ Keypad Matrix & Cols 1 - 5 & 10k Ohm Resistors & Leg 1 & One per column \\
 10k Ohm Resistors & Leg 2 & Power Rail & 5V & Pulls cols HIGH \\
 \hline
 \end{tabular}
+
+\label{tab:wiring}
 \end{table*}
 
 \section{Software Hardships and Explicit Compromises}
@@ -245,12 +249,12 @@ The final production code incorporates the fixed-point math engine,the 91-point 
 The code is present in the \fbox{\parbox{\linewidth}{\url{https://github.com/Avaneesh-Josyula/Scientific-calculator-on-ATtiny85/tree/main/codes/main/src}}} 
 directory under the name \textit{main.c}
 
-\section{Circuit}
+\section{Circuit Schematic}
 
 \begin{figure}[H]
     \centering
-    \includegraphics[width=0.9\linewidth]{./pics/circuitpic.jpeg}
-    \caption{Circuit picture}
+    \includegraphics[width=1\textwidth]{./pics/ATtiny_sch.png}
+    \caption{Circuit Schematic}
     \label{fig:placeholder}
 \end{figure}
 
